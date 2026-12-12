@@ -8,7 +8,7 @@ test.beforeEach(async ({ loginPage }) => {
 });
 
 
-test('@smoke verify product header', async ({ homePage, searchResultsPage, productInfoPage }) => {
+test('@smoke verified product header', async ({ homePage, searchResultsPage, productInfoPage }) => {
     await homePage.doSearch('macbook');
     await searchResultsPage.selectProduct('MacBook Pro');
     expect(await productInfoPage.getProductHeader()).toBe('MacBook Pro');

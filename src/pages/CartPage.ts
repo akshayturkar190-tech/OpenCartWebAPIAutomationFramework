@@ -1,5 +1,5 @@
 
 export class cartpages{
-    x=12;
+    x=11;
     username='cart';
 };

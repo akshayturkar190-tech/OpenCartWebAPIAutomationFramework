@@ -8,4 +8,5 @@ export class demotes {
 
 function demotest{
     console.log('Akshay is testing');
+    console.log('Done');
 };
